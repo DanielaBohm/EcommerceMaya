@@ -1,0 +1,197 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #ffcce0;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #ff99cc;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+    color: #880044;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #880044;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #ff3366;
+}
+
+.produtos-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.produto {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 15px;
+    background-color: #ffffff;
+    text-align: center;
+    width: 220px;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.produto:hover {
+    transform: scale(1.03);
+}
+
+.produto img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.produto h2 {
+    font-size: 18px;
+    color: #333;
+    margin: 10px 0;
+}
+
+.produto p {
+    font-size: 16px;
+    color: #555;
+}
+
+button {
+    background-color: #ff6699;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #e05588;
+}
+
+footer {
+    text-align: center;
+    background-color: #ffcce0;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+
+/*banner*/
+
+.hero-banner {
+            width: 100%;
+            height: 400px; /* Altura do banner, ajuste conforme necessário */
+            background-image: url('assets/imagens/banner2.webp'); /* Substitua pela URL da sua imagem */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white; /* Cor do texto no banner */
+            position: relative;
+            overflow: hidden; /* Garante que nada transborde */
+            margin-bottom: 30px; /* Espaçamento após o banner */
+        }
+
+        .hero-banner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4); /* Overlay escuro para melhorar a legibilidade do texto */
+            z-index: 1;
+        }
+
+        .banner-content {
+            position: relative;
+            z-index: 2; /* Garante que o conteúdo fique acima do overlay */
+            max-width: 800px; /* Largura máxima do conteúdo do texto */
+            padding: 20px;
+        }
+
+        .banner-content h1 {
+            font-size: 3em; /* Tamanho do título */
+            margin-bottom: 15px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Sombra para o texto do título */
+        }
+
+        .banner-content p {
+            font-size: 1.2em; /* Tamanho do parágrafo */
+            margin-bottom: 30px;
+            line-height: 1.5;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4); /* Sombra para o texto do parágrafo */
+        }
+
+        .btn-shop-now {
+            display: inline-block;
+            background-color:rgb(25, 230, 151); /* Cor vibrante para o botão, ajuste conforme sua marca */
+            color: white;
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* Sombra para o botão */
+        }
+
+        .btn-shop-now:hover {
+            background-color: #ff5722; /* Tom mais escuro no hover */
+            transform: translateY(-2px); /* Efeito sutil ao passar o mouse */
+        }
+
+        /* --- Responsividade do Banner --- */
+        @media (max-width: 768px) {
+            .hero-banner {
+                height: 300px;
+            }
+            .banner-content h1 {
+                font-size: 2.2em;
+            }
+            .banner-content p {
+                font-size: 1em;
+            }
+            .btn-shop-now {
+                padding: 12px 25px;
+                font-size: 1em;
+            }
+        }
+        @media (max-width: 480px) {
+            .hero-banner {
+                height: 250px;
+            }
+            .banner-content h1 {
+                font-size: 1.8em;
+            }
+            .banner-content p {
+                font-size: 0.9em;
+            }
+            .btn-shop-now {
+                padding: 10px 20px;
+                font-size: 0.9em;
+            }
+        }
